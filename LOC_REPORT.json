@@ -1,0 +1,11 @@
+{
+  "physical_lines": {
+    "application": 300,
+    "handwritten_tests": 78,
+    "generated_tests": 60100,
+    "development_tools": 14
+  },
+  "total": 60492,
+  "includes_blank_lines_and_comments": true,
+  "excludes_documentation": true
+}
